@@ -1,0 +1,1 @@
+<?php echo password_hash('adminc123', PASSWORD_DEFAULT); ?>
